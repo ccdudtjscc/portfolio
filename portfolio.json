@@ -5,7 +5,10 @@
   "cards": [
     {"week": 1, "title": "감 테스트", "line": "서울에 눈이 얼마나 오는지 다섯 문항으로 맞혀 보는 퀴즈. 폰에서 풀 수 있습니다",
      "judgment": "내가 내린 판단 — 눈 온 날을 하루 1cm 이상으로 정하고 그 기준을 문항 문장에 넣었다. 정답 하나는 엑셀로 직접 세어 맞췄다",
-     "ai": ["Claude Code", "v0", "Perplexity"], "url": "https://gam-test-indol.vercel.app/", "img": "img/w1.jpg"}
+     "ai": ["Claude Code", "v0", "Perplexity"], "url": "https://gam-test-indol.vercel.app/", "img": "img/w1.jpg"},
+    {"week": 2, "title": "사내 IT 요청 분류기 — 빈 폴더에서", "line": "IT 요청 한 줄을 넣으면 칸 · 긴급도 · 이유가 나옵니다. 문장과 정답은 직접 만들었습니다",
+     "judgment": "보안을 놓치는 것을 가장 나쁜 실수로 정했다. 규칙은 보안 4건을 모두 놓쳤고 AI는 1건을 놓쳤다. 채점용 30개의 정답은 AI의 의도를 가린 채 내가 붙였고, 6개가 갈렸다. AI가 놓친 1건은 «스팸이죠?»였는데, 내 기준에 스팸이 없어서 생긴 빈틈이라 고치지 않고 남겼다. 채점용 30개를 보고 고치면 점수가 부풀기 때문이다.",
+     "ai": ["Claude Code", "Gemini"], "url": "https://my-classifier-black.vercel.app/", "img": ""}
   ],
   "proposal": null
 }
