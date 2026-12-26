@@ -20,7 +20,10 @@
      "ai": ["Claude Code"], "url": "https://metric-dictionary-theta.vercel.app/", "img": "img/w5.png"},
     {"week": 6, "title": "PPT 양식 명세서 추출기", "line": "회사 PPT 양식(.pptx)을 올리면 AI가 양식대로 장표를 만들 수 있는 명세서(.md)를 내려받는 도구입니다. 판정 대시보드: https://my-analytics-site-three.vercel.app/",
      "judgment": "표지의 꼬리말·쪽 번호는 복사해도 숨김 상태로 남았다. 그래서 명세서의 코드가 숨긴 자리를 건너뛰게 했다. 있는 것처럼 보이고 안 나오는 것보다 «표지에는 넣지 않는다»가 분명하다고 봤다.",
-     "ai": ["Claude Code", "Vercel"], "url": "https://ppt-spec-six.vercel.app/", "img": "img/w6.png"}
+     "ai": ["Claude Code", "Vercel"], "url": "https://ppt-spec-six.vercel.app/", "img": "img/w6.png"},
+    {"week": 7, "title": "주간 리뷰와 AI 제안 대시보드", "line": "내 PC에서 대시보드의 버튼을 누르면 Claude Code가 방안을 제안하고, 승인하면 그날의 숫자로 고정한 제안 대시보드가 열립니다: https://my-analytics-site-three.vercel.app/proposal/index.html",
+     "judgment": "지난주 대응 둘이 정해 둔 기준에 못 미쳐, 같은 대응을 늘리지 않고 해 보지 않은 방안을 작게 시험하기로 했다.",
+     "ai": ["Claude Code", "Playwright", "Vercel"], "url": "https://my-analytics-site-three.vercel.app/proposal/index.html", "img": "img/w7.png"}
   ],
   "proposal": null
 }
