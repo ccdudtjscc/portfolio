@@ -14,7 +14,10 @@
      "ai": ["Claude Code", "Google Colab"], "url": "https://cleaner-90c2vpynx-0201-9b82.vercel.app/", "img": "img/w3.png"},
     {"week": 4, "title": "월간 보고 SQL 앱", "line": "매달 추출한 엑셀을 넣으면 정해 둔 질문의 답이 SQL과 함께 나옵니다. 파일은 브라우저를 떠나지 않습니다",
      "judgment": "문의가 한 번도 없는 고객도 비교에서 빠지지 않도록, 문의를 고객별로 먼저 합친 뒤 고객 표에 붙이기로 정했다. 그대로 붙이면 5만 명이 59,391줄로 부풀고, 먼저 합치면 5만 줄 그대로다. 그렇게 세어 보니 문의가 없는 고객의 해지율(19.2%)이 문의한 고객(9.2%)보다 높았다. 다만 원인은 모른다.",
-     "ai": ["Claude Code", "Gemini"], "url": "https://sql-window-ruddy.vercel.app/", "img": "img/w4.png"}
+     "ai": ["Claude Code", "Gemini"], "url": "https://sql-window-ruddy.vercel.app/", "img": "img/w4.png"},
+    {"week": 5, "title": "지표 사전", "line": "지표마다 정의서 한 장을 두고, 카드와 대시보드가 같은 정의서를 읽어 계산합니다",
+     "judgment": "회의에서 화면을 열면 제일 먼저 묻는 건 «지금 고객이 몇 명이고, 얼마를 청구했고, 실제로 쓰고는 있나»라고 생각했다. 그래서 월말 유지 고객 수, 월 청구 합계, 활성 고객 비율을 맨 위에 크게 뒀다. 신규 가입, 고객당 매출, 상담 만족도는 한 달 숫자만 보면 괜히 놀라기 쉬워서, 흐름으로 보라고 아래에 내렸다.",
+     "ai": ["Claude Code"], "url": "https://metric-dictionary-theta.vercel.app/", "img": "img/w5.png"}
   ],
   "proposal": null
 }
