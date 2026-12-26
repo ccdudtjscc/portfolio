@@ -14,7 +14,7 @@
      "ai": ["Claude Code", "Google Colab"], "url": "https://cleaner-90c2vpynx-0201-9b82.vercel.app/", "img": "img/w3.png"},
     {"week": 4, "title": "월간 보고 SQL 앱", "line": "매달 추출한 엑셀을 넣으면 정해 둔 질문의 답이 SQL과 함께 나옵니다. 파일은 브라우저를 떠나지 않습니다",
      "judgment": "문의가 한 번도 없는 고객도 비교에서 빠지지 않도록, 문의를 고객별로 먼저 합친 뒤 고객 표에 붙이기로 정했다. 그대로 붙이면 5만 명이 59,391줄로 부풀고, 먼저 합치면 5만 줄 그대로다. 그렇게 세어 보니 문의가 없는 고객의 해지율(19.2%)이 문의한 고객(9.2%)보다 높았다. 다만 원인은 모른다.",
-     "ai": ["Claude Code", "Gemini"], "url": "https://sql-window-ruddy.vercel.app/", "img": ""}
+     "ai": ["Claude Code", "Gemini"], "url": "https://sql-window-ruddy.vercel.app/", "img": "img/w4.png"}
   ],
   "proposal": null
 }
